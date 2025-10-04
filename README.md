@@ -10,3 +10,10 @@ Currently, two official plugins are available:
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+- create login page install axios
+- CORS - install cors for backend, add middleware to app with configuration: origin, credentials: true
+- Whenever you are making api call so pass axios => { withCredentials: true }
+- Install react-redux + toolkit 
+    => configureStore => Provider => createSlice => add reducer to store.
