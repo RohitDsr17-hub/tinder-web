@@ -19,4 +19,5 @@ If you are developing a production application, we recommend using TypeScript wi
     => configureStore => Provider => createSlice => add reducer to store.
 - If token is not present then redirect to the login page.
 - Logout
+- Get the feed and add the feed to the store
 - Profile Page
