@@ -17,3 +17,6 @@ If you are developing a production application, we recommend using TypeScript wi
 - Whenever you are making api call so pass axios => { withCredentials: true }
 - Install react-redux + toolkit 
     => configureStore => Provider => createSlice => add reducer to store.
+- If token is not present then redirect to the login page.
+- Logout
+- Profile Page
