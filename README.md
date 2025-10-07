@@ -20,4 +20,6 @@ If you are developing a production application, we recommend using TypeScript wi
 - If token is not present then redirect to the login page.
 - Logout
 - Get the feed and add the feed to the store
-- Profile Page
+- Edit Profile Page
+- Show toast message on save
+- See all my connections
